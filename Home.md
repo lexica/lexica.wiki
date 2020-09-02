@@ -36,6 +36,10 @@ Basic+: Add diagonals (but do not require a word on all diagonals) and increase 
 
 Works well with variant to find all words, and see how long time you used. Perhaps call it Primary School mode, to appeal to teachers to use it in class. 
 
+#### Limit to most common words
+
+There are many ways that a subset of the most common words would be useful in different game modes. A clearly useful one is for beginners/primary school players. A middle way between just having the common words and the full set of all words would be to use both, list both the total and the common words during play, and after finished game show first a list of the common words and then a list of the hard ones (so group them, both the ones you found and the ones you did not find). 
+
 References:
 * [Add setting to only use words in horizontal/Vertical way](https://github.com/lexica/lexica/issues/95)
 
