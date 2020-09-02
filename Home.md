@@ -42,6 +42,7 @@ There are many ways that a subset of the most common words would be useful in di
 
 References:
 * [Add setting to only use words in horizontal/Vertical way](https://github.com/lexica/lexica/issues/95)
+* [Use 12dicts English dictionaries](https://github.com/lexica/lexica/issues/58)
 
 ### Available configuration options
 
