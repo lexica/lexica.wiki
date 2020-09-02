@@ -28,9 +28,13 @@ Don't allow the user to select words. Instead just show the words on screen so p
 References:
 * [Randomize letter orientation](https://github.com/lexica/lexica/issues/24)
 
-### Basic
+### Basic/beginner/primary school
 
-Restrict to only horizontal or vertical words. Perhaps use bigger boards to make it more likely there are good words to choose from.
+Restrict to only horizontal or vertical words, in straight order (mix of directions). Use bigger boards (8x8), use a crossword generator to make sure there is at least one word on each row/column. Absolutely needs the variant to limit to most common words, maybe limit to 500 most common words for this mode. 
+
+Basic+: Add diagonals (but do not require a word on all diagonals) and increase to more words, perhaps 1000 most common. 
+
+Works well with variant to find all words, and see how long time you used. Perhaps call it Primary School mode, to appeal to teachers to use it in class. 
 
 References:
 * [Add setting to only use words in horizontal/Vertical way](https://github.com/lexica/lexica/issues/95)
