@@ -59,3 +59,15 @@ While there are many good ideas floating around, some require a few too many cha
 
 * [Word search](https://github.com/lexica/lexica/issues/110)
 * [[FR] new mode: letters in a circle](https://github.com/lexica/lexica/issues/133)
+
+## High score tables
+
+Currently, all we have is a single number on the home screen, that mystically changes as the user changes preferences (until they realise it is tied to some hidden notion of a game mode).
+
+The following should be implemented:
+* Record the top X scores for each mode instead of just one.
+* Allow the user to view the top scores (e.g. by clicking the "High score" area on the splash screen).
+* Post game, the user should be told how their score fits into existing high scores. This could either be a new tab, or the default screen shown after a game - with the option to view details of the board, subsequently taking you to the current end-game screen.
+
+References:
+* [Feature request: Show when you have a new record](https://github.com/lexica/lexica/issues/167)
