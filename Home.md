@@ -4,7 +4,7 @@
 
 Often there are requests to add new features, and these come in the way of additional preferences.
 This was wonderful at the beginning of Lexica, when only a few preferences existed, but now it is becoming unmaintainable.
-Each new option increases the possible permutations available many tiems over, amking it harder to test, but also harder to explain to users what the rules are and how their High Scores are captured.
+Each new option increases the possible permutations available many tiems over, making it harder to test, but also harder to explain to users what the rules are and how their High Scores are captured.
 
 Going forward, the goal is to design the notion of "Game Modes", whereby we hand-curate a set of preconfigured options using the preferences that are available. Perhaps in the future people could craft their own game modes too.
 
