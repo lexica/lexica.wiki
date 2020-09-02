@@ -28,6 +28,13 @@ Don't allow the user to select words. Instead just show the words on screen so p
 References:
 * [Randomize letter orientation](https://github.com/lexica/lexica/issues/24)
 
+### Basic
+
+Restrict to only horizontal or vertical words. Perhaps use bigger boards to make it more likely there are good words to choose from.
+
+References:
+* [Add setting to only use words in horizontal/Vertical way](https://github.com/lexica/lexica/issues/95)
+
 ### Available configuration options
 
 We currently have a bunch of options which could be assembled in various ways to achieve game modes in one way or another. By keeping these in the backend, it allows simpler creation of game modes, and leaves open the notion of users-specified game modes in the future.
@@ -42,3 +49,4 @@ We currently have a bunch of options which could be assembled in various ways to
 While there are many good ideas floating around, some require a few too many changes to the core of Lexica. Implementing these would cause too much rework, and so it is recommended that if these are really desired, that a fork of Lexica is made to support the new formats.
 
 * [Word search](https://github.com/lexica/lexica/issues/110)
+* [[FR] new mode: letters in a circle](https://github.com/lexica/lexica/issues/133)
