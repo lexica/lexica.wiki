@@ -14,6 +14,7 @@ Unlimited time. Focus on finding as many words as possible at your leisure.
 
 References:
 * [New game mode: Find all words](https://github.com/lexica/lexica/issues/160)
+* [Feature request: unlimited time](https://github.com/lexica/lexica/issues/93)
 
 ### Speed
 
