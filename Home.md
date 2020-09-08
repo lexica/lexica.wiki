@@ -59,6 +59,7 @@ While there are many good ideas floating around, some require a few too many cha
 
 * [Word search](https://github.com/lexica/lexica/issues/110)
 * [[FR] new mode: letters in a circle](https://github.com/lexica/lexica/issues/133)
+* [Lexica Junior](https://github.com/lexica/lexica/issues/183)
 
 ## High score tables
 
